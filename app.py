@@ -361,7 +361,7 @@ def main():
         st.markdown("<p class='side-label'>NAVIGASI</p>", unsafe_allow_html=True)
         halaman = st.radio(
             "Menu Navigasi",
-            ["Beranda", "Analisis Dataset (EDA)", "Prapemrosesan", "Deteksi Manipulasi"],
+            ["Beranda", "Analisis Dataset (EDA)", "Prapemrosesan", "Klasifikasi Manipulasi"],
             label_visibility="collapsed"
         )
 
@@ -407,10 +407,10 @@ def main():
         <div class="hero-card">
             <div class="badge-pill">DIGITAL IMAGE FORENSICS | LIGHTWEIGHT DEEP LEARNING</div>
             <div class="hero-heading">
-                Deteksi Forensik <span class="hero-highlight">Manipulasi Citra Digital</span> Berbasis MobileNetV2 & CBAM
+                Klasifikasi Forensik <span class="hero-highlight">Manipulasi Citra Digital</span> Berbasis MobileNetV2 & CBAM
             </div>
             <div class="hero-sub">
-                Sistem klasifikasi biner (<i>Authentic</i> vs <i>Tampered</i>) untuk mendeteksi rekayasa <i>copy-move</i> dan
+                Sistem klasifikasi biner (<i>Authentic</i> vs <i>Tampered</i>) untuk menklasifikasi rekayasa <i>copy-move</i> dan
                 <i>image splicing</i> menggunakan <b>Error Level Analysis (ELA) In-Memory</b> pada <b>12.614 citra</b> dataset
                 <b>CASIA v2.0</b> skala penuh tanpa pembatasan format maupun <i>undersampling</i>.
             </div>
@@ -631,7 +631,7 @@ def main():
     # ================================================================
     # HALAMAN 4: DETEKSI MANIPULASI (INFERENSI MODEL ASLI)
     # ================================================================
-    elif halaman == "Deteksi Manipulasi":
+    elif halaman == "Klasifikasi Manipulasi":
         st.markdown(f"""
         <div class="hero-card" style="padding: 24px 30px;">
             <div class="badge-pill">AI-POWERED FORENSIC CLASSIFICATION</div>
@@ -689,7 +689,7 @@ def main():
                         <div style="font-size:0.74rem; letter-spacing:0.08em; color:#b91c1c; font-weight:700;">HASIL KLASIFIKASI MODEL</div>
                         <div style="font-size:1.95rem; font-weight:800; color:#b91c1c; margin:6px 0;">Tampered (Termanipulasi)</div>
                         <div style="font-size:0.86rem; color:#475569;">
-                            Terdeteksi ketidaksinkronan tingkat kompresi (indikasi <i>image splicing</i> atau <i>copy-move</i>).
+                            Terklasifikasi ketidaksinkronan tingkat kompresi (indikasi <i>image splicing</i> atau <i>copy-move</i>).
                         </div>
                     </div>
                     """, unsafe_allow_html=True)
